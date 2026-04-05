@@ -1,0 +1,77 @@
+# MERN Demo Project
+
+## 📌 Beschreibung
+
+Dieses Projekt ist eine Demo-Anwendung, die mit dem MERN-Stack entwickelt wurde: MongoDB, Express.js, React und Node.js.
+
+Die Idee hinter dem Projekt ist es, eine einfache Webanwendung zu demonstrieren, mit der man Tabellen für verschiedene Zwecke erstellen und verwalten kann, z. B.:
+
+* Mitarbeiterverwaltung
+* Einkäufe / Bestellungen
+* Allgemeine Datenspeicherung
+
+Alle Daten werden in einer Datenbank gespeichert und können über eine Benutzeroberfläche angezeigt und bearbeitet werden.
+
+---
+
+## 🚀 Features
+
+* Erstellung und Verwaltung von Tabellen (z. B. Mitarbeiter, Einkäufe)
+* Daten speichern, bearbeiten und löschen (CRUD)
+* Verbindung zu einer Datenbank
+* Einfache Benutzeroberfläche mit React
+* REST API mit Express und Node.js
+
+---
+
+## 🛠️ Technologien
+
+* Frontend: React
+* Backend: Node.js + Express.js
+* Datenbank: MongoDB
+
+---
+
+## 📥 Projekt herunterladen / ansehen
+
+Da die Projektdatei zu groß für GitHub ist, wurde sie extern gespeichert.
+
+👉 **Hier kannst du das Projekt herunterladen oder ansehen:**
+Link: https://1drv.ms/f/c/9D0334C5BCA47EF3/IgCtOhwtvjyQTKS9lEnJb5EfAQ7_y5p1fcfj3FH0ByOw96Q?e=eJJoWH
+
+---
+
+## ⚙️ Installation (optional)
+
+Falls du das Projekt lokal ausführen möchtest:
+
+```bash
+# Repository klonen
+git clone https://github.com/MoHadi/First_Mern_Project.git
+
+# In das Projektverzeichnis wechseln
+cd First_Mern_Project
+
+# Abhängigkeiten installieren (Backend)
+cd backend
+npm install
+
+# Abhängigkeiten installieren (Frontend)
+cd ../frontend
+npm install
+
+# Projekt starten
+npm start
+```
+
+---
+
+## 💡 Hinweis
+
+Dies ist ein Demo-Projekt und dient hauptsächlich zu Lern- und Demonstrationszwecken.
+
+---
+
+## 👨‍💻 Autor
+
+MOHAMAD AL HADE
